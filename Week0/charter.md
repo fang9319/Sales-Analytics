@@ -31,6 +31,9 @@ Week 3: A=Boris Kum B=Britten Dortmans C=Liu Zifang D=Nazma Sheraz
 Week 4: A=Nazma Sheraz B=Boris Kum C=Britten Dortmans D=Liu Zifang  
 *ROLES: A(GitHub Repository Coordinator), B(NotebookLM Coordinator), C(Supabase Coordinator), D(Team Charter Coordinator), E(Portfolio Structure + Documentation)*
 
-SIGNATURES:  1. Liu Zifang    2. Nazma Sheraz  
-             3. Boris Kim    4. Britten Dortmans  
+SIGNATURES:  
+1. *Liu Zifang*  
+2. *Nazma Sheraz*  
+3. *Boris Kim*  
+4. *Britten Dortmans*  
 DATE: 27.11.2026
