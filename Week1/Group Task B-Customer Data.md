@@ -1,4 +1,4 @@
-### Task Card B - Customers Data Summary — Nazma
+### Task Card B - Customers Data Summary - Nazma
 
 #### Key Findings (`customers` Table)
 - **Total records:** `3,105` customer rows in the database across 9 columns.
