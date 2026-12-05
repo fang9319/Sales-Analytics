@@ -1,7 +1,7 @@
 ### Task Card B - Customers Data Summary - Nazma
 
 #### Key Findings (`customers` Table)
-- **Total records:** `3,105` customer rows in the database across 9 columns.
+- **Total records:** `3,150` customer rows in the database across 9 columns.
 - **Missing contact data:** `380` records are missing an email address, limiting direct email reach.
 - **Duplicate Emails:** `130` email addresses appear more than once across the table.
 - **City formatting variations:** `12` actual cities appear as `54` distinct entries.
